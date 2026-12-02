@@ -4,7 +4,7 @@
 
 |---------+------------------------------------------|
 | source  | git:https://codeberg.org/cage/nodgui.git |
-| commit  | d6356d4                                  |
+| commit  | 3da5aa9                                  |
 | systems | nodgui                                   |
 |---------+------------------------------------------|
   
